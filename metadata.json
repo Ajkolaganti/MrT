@@ -1,0 +1,7 @@
+{
+  "name": "Mr. T’s Pressure Cleaning LLC",
+  "description": "Professional exterior cleaning services for Broward and Palm Beach County. Licensed and insured pressure washing you can trust.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
